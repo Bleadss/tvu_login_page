@@ -1,0 +1,85 @@
+body {
+    background-color: #e9ebee;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+.login-container {
+    width: 400px;
+    margin: 50px auto;
+    background: white;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.logo-tvu {
+    display: block;
+    margin: 0 auto 10px;
+    width: 100px;
+}
+
+.title-top {
+    text-align: center;
+    font-weight: bold;
+    color: #333;
+    text-transform: uppercase;
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.title-main {
+    text-align: center;
+    font-weight: bold;
+    color: #111;
+    font-size: 16px;
+    margin-bottom: 20px;
+    line-height: 1.4;
+}
+
+.input-group-addon {
+    background-color: #eee;
+}
+
+.btn-login {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 8px;
+    width: 100%;
+    font-weight: bold;
+}
+
+.btn-ms {
+    background-color: #0078d4;
+    color: white;
+    margin-top: 10px;
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+}
+
+.btn-tvu {
+    background-color: #d93025;
+    color: white;
+    margin-top: 10px;
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+}
+
+.forgot-pass {
+    display: block;
+    margin-top: 15px;
+    color: #007bff;
+    text-decoration: none;
+}
+
+.remember-me {
+    margin-top: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
